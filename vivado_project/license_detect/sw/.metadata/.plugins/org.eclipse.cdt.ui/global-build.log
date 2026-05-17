@@ -1,0 +1,48 @@
+15:30:59 **** Incremental Build of project test6_pf ****
+buildplatform.bat 63186 test6_pf no_domain_build 
+XSDB Server Channel: tcfchan#34
+15:31:02 **** Clean-only build of configuration Debug for project test6 ****
+make clean 
+rm -rf  ./src/goat.o ./src/platform.o  ./src/goat.d ./src/platform.d  test6.elf.size  test6.elf
+' '
+15:31:02 **** Incremental Build of configuration Debug for project test6 ****
+make all 
+'Building file: ../src/goat.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -Os -g3 -c -fmessage-length=0 -MT"src/goat.o" -ID:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test6_pf/export/test6_pf/sw/test6_pf/standalone_domain/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/goat.d" -MT"src/goat.o" -o "src/goat.o" "../src/goat.c"
+../src/goat.c: In function 'dump_to_file_semihosting':
+../src/goat.c:337:24: warning: format '%x' expects argument of type 'unsigned int', but argument 3 has type 'long unsigned int' [-Wformat=]
+  337 |         fprintf(f, "%08x%08x\n",
+      |                     ~~~^
+      |                        |
+      |                        unsigned int
+      |                     %08lx
+  338 |                 (u32)(buf[offset + i] >> 32),
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                 |
+      |                 long unsigned int
+../src/goat.c:337:28: warning: format '%x' expects argument of type 'unsigned int', but argument 4 has type 'long unsigned int' [-Wformat=]
+  337 |         fprintf(f, "%08x%08x\n",
+      |                         ~~~^
+      |                            |
+      |                            unsigned int
+      |                         %08lx
+  338 |                 (u32)(buf[offset + i] >> 32),
+  339 |                 (u32)(buf[offset + i] & 0xFFFFFFFF));
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                 |
+      |                 long unsigned int
+'Finished building: ../src/goat.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -Os -g3 -c -fmessage-length=0 -MT"src/platform.o" -ID:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test6_pf/export/test6_pf/sw/test6_pf/standalone_domain/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: test6.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test6_pf/export/test6_pf/sw/test6_pf/standalone_domain/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "test6.elf"  ./src/goat.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group
+c:/xilinx/vitis/2022.2/gnu/microblaze/nt/x86_64-oesdk-mingw32/usr/bin/microblaze-xilinx-elf/../../libexec/microblaze-xilinx-elf/gcc/microblaze-xilinx-elf/11.2.0/real-ld.exe: test6.elf section `.text' will not fit in region `microblaze_0_local_memory_ilmb_bram_if_cntlr_Mem_microblaze_0_local_memory_dlmb_bram_if_cntlr_Mem'
+c:/xilinx/vitis/2022.2/gnu/microblaze/nt/x86_64-oesdk-mingw32/usr/bin/microblaze-xilinx-elf/../../libexec/microblaze-xilinx-elf/gcc/microblaze-xilinx-elf/11.2.0/real-ld.exe: region `microblaze_0_local_memory_ilmb_bram_if_cntlr_Mem_microblaze_0_local_memory_dlmb_bram_if_cntlr_Mem' overflowed by 32736 bytes
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:38: test6.elf] Error 1

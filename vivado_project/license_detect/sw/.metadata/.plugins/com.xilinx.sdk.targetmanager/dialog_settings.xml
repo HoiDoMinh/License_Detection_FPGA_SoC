@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="devices_info_Local" value="{&quot;cables&quot;:[{&quot;name&quot;:&quot;Digilent JTAG-SMT1 210203A033EEA&quot;,&quot;indexContextMap&quot;:{&quot;2&quot;:&quot;jsn-JTAG-SMT1-210203A033EEA-33687093-0&quot;}}]}"/>
+	<item key="test_appli_system-bitFile" value="${project_loc:test_appli}/_ide/bitstream/axis_project.bit"/>
+	<item key="test_appli_system-bmmFile" value="${project_loc:test_appli}/_ide/bitstream/axis_project.mmi"/>
+	<item key="test_appli_system-target" value="Local"/>
+	<item key="test_appli_system-device" value="Auto Detect"/>
+	<item key="test_appli_system-partial_bit" value="false"/>
+	<item key="test_appli_system-skip_rev_check" value="false"/>
+	<item key="programfpga.sdxproject" value="test_appli_system"/>
+	<item key="test_appli_system-microblaze_0-initElf" value="bootloop"/>
+</section>

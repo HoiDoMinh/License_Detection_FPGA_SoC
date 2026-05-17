@@ -1,0 +1,211 @@
+#include <stdio.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include "xparameters.h"
+#include "xaxidma.h"
+#include "xgpio.h"
+#include "xil_cache.h"
+
+#define DMA_DEV_ID       XPAR_AXIDMA_0_DEVICE_ID
+#define GPIO_DEV_ID      XPAR_GPIO_0_DEVICE_ID
+#define MAX_BUFFER_WORDS 2048
+#define TIMEOUT_MM2S     50000000UL
+#define TIMEOUT_S2MM     200000000UL
+
+u64 input_buf[MAX_BUFFER_WORDS]  __attribute__((aligned(64)));
+u64 output_buf[MAX_BUFFER_WORDS] __attribute__((aligned(64)));
+
+XAxiDma AxiDma;
+XGpio   Gpio;
+
+// =========================================================================
+// KHỞI TẠO
+// =========================================================================
+int init_peripherals() {
+    int Status;
+
+    Status = XGpio_Initialize(&Gpio, GPIO_DEV_ID);
+    if (Status != XST_SUCCESS) {
+        xil_printf("GPIO Init Failed\r\n");
+        return XST_FAILURE;
+    }
+    XGpio_SetDataDirection(&Gpio, 1, 0x00000000); // Channel 1: output
+    XGpio_DiscreteWrite(&Gpio, 1, 0x00000000);
+
+    XAxiDma_Config *CfgPtr = XAxiDma_LookupConfig(DMA_DEV_ID);
+    if (!CfgPtr) {
+        xil_printf("No config found for DMA\r\n");
+        return XST_FAILURE;
+    }
+
+    Status = XAxiDma_CfgInitialize(&AxiDma, CfgPtr);
+    if (Status != XST_SUCCESS) {
+        xil_printf("DMA Init Failed\r\n");
+        return XST_FAILURE;
+    }
+
+    XAxiDma_IntrDisable(&AxiDma, XAXIDMA_IRQ_ALL_MASK, XAXIDMA_DEVICE_TO_DMA);
+    XAxiDma_IntrDisable(&AxiDma, XAXIDMA_IRQ_ALL_MASK, XAXIDMA_DMA_TO_DEVICE);
+
+    xil_printf("Init OK\r\n");
+    return XST_SUCCESS;
+}
+
+// =========================================================================
+// RESET TOÀN HỆ THỐNG
+// Quan trọng: phải đảm bảo start=0 TRƯỚC KHI nhả reset
+// vì wrapper dùng level — nếu start=1 khi nhả reset, FSM chạy ngay
+// =========================================================================
+void reset_system(u32 ctrl_val_no_start) {
+    // Bước 1: Reset DMA
+    XAxiDma_Reset(&AxiDma);
+    while (!XAxiDma_ResetIsDone(&AxiDma)) { __asm__("nop"); }
+
+    // Bước 2: Đưa core vào reset (soft_rst=1, start=0)
+    XGpio_DiscreteWrite(&Gpio, 1, 0x00000002); // bit1=soft_rst, bit0=start=0
+    for (volatile int i = 0; i < 5000; i++);
+
+    // Bước 3: Nhả reset, ghi ctrl_val không có start
+    XGpio_DiscreteWrite(&Gpio, 1, ctrl_val_no_start); // start=0
+    for (volatile int i = 0; i < 5000; i++);
+    // Lúc này core ở KG_INIT, chờ start=1
+}
+
+// =========================================================================
+// CHẠY DILITHIUM
+// Flow với wrapper level-start + ready_i_mux=7:
+//   1. Reset
+//   2. Setup S2MM
+//   3. Bật start=1 → FSM vào KG_HASH_Z, ready_i=1 ngay (nhờ fix ready_i_mux=7)
+//   4. Setup MM2S ngay sau (core đã ready)
+//   5. Giữ start=1 trong suốt quá trình nhận data (tuỳ FSM yêu cầu)
+//   6. Poll MM2S xong → kéo start=0
+//   7. Poll S2MM xong
+// =========================================================================
+int dilithium_run(u8 mode, u8 sec_lvl, u16 input_words, u16 expected_out_words) {
+    int Status;
+    volatile u32 timeout;
+
+    // Flush/Invalidate cache
+    Xil_DCacheFlushRange((UINTPTR)input_buf,  (u32)input_words * 8);
+    Xil_DCacheInvalidateRange((UINTPTR)output_buf, (u32)expected_out_words * 8);
+
+    // Build ctrl_val — KHÔNG có start bit (bit0=0)
+    u32 ctrl_val = 0;
+    ctrl_val |= ((u32)expected_out_words << 16);
+    ctrl_val |= ((u32)(sec_lvl & 0x7) << 4);
+    ctrl_val |= ((u32)(mode    & 0x3) << 2);
+    // bit0 = 0 (start chưa bật)
+    // bit1 = 0 (soft_rst=0)
+
+    xil_printf("\r\n=== dilithium_run ===\r\n");
+    xil_printf("ctrl_val=0x%08x mode=%d sec=%d in=%d out=%d\r\n",
+               ctrl_val, mode, sec_lvl, input_words, expected_out_words);
+
+    // --- Bước 1: Reset ---
+    xil_printf("[1] Reset...\r\n");
+    reset_system(ctrl_val);
+
+    // --- Bước 2: Setup S2MM TRƯỚC khi start ---
+    // S2MM phải sẵn sàng nhận trước khi core bắt đầu output
+    xil_printf("[2] S2MM setup...\r\n");
+    Status = XAxiDma_SimpleTransfer(&AxiDma,
+                                    (UINTPTR)output_buf,
+                                    (u32)expected_out_words * 8,
+                                    XAXIDMA_DEVICE_TO_DMA);
+    if (Status != XST_SUCCESS) {
+        xil_printf("ERROR: S2MM setup failed=%d\r\n", Status);
+        return XST_FAILURE;
+    }
+
+    // --- Bước 3: Bật start=1 → core vào KG_HASH_Z ---
+    // Nhờ ready_i_mux=7: ngay khi vào KG_HASH_Z (ctr=0), ready_i=1
+    // → s_axis_tready=1 ngay lập tức
+    xil_printf("[3] Start=1 (core enters KG_HASH_Z, tready=1)...\r\n");
+    XGpio_DiscreteWrite(&Gpio, 1, ctrl_val | 0x00000001); // bit0=start=1
+
+    // Đợi vài cycle để FSM ổn định vào KG_HASH_Z
+    // (1 cycle clock + pipeline register) — ~10 NOP là đủ
+    for (volatile int i = 0; i < 50; i++) { __asm__("nop"); }
+
+    // --- Bước 4: Setup MM2S — lúc này tready=1, DMA có thể gửi ngay ---
+    xil_printf("[4] MM2S setup...\r\n");
+    Status = XAxiDma_SimpleTransfer(&AxiDma,
+                                    (UINTPTR)input_buf,
+                                    (u32)input_words * 8,
+                                    XAXIDMA_DMA_TO_DEVICE);
+    if (Status != XST_SUCCESS) {
+        xil_printf("ERROR: MM2S setup failed=%d\r\n", Status);
+        XGpio_DiscreteWrite(&Gpio, 1, ctrl_val); // kéo start=0 nếu lỗi
+        return XST_FAILURE;
+    }
+
+    // --- Bước 5: Poll MM2S done ---
+    // Giữ start=1 trong khi DMA đang truyền
+    xil_printf("[5] Waiting MM2S...\r\n");
+    timeout = 0;
+    while (XAxiDma_Busy(&AxiDma, XAXIDMA_DMA_TO_DEVICE)) {
+        if (++timeout >= TIMEOUT_MM2S) {
+            xil_printf("ERROR: MM2S hung! tready vẫn=0 hoặc core stall.\r\n");
+            XGpio_DiscreteWrite(&Gpio, 1, ctrl_val); // reset start
+            return XST_FAILURE;
+        }
+    }
+    xil_printf("  MM2S OK (polls=%u)\r\n", timeout);
+
+    // --- Bước 6: Kéo start=0 sau khi MM2S xong ---
+    // Input đã được core nhận đủ, không cần giữ start nữa
+    XGpio_DiscreteWrite(&Gpio, 1, ctrl_val); // bit0=0
+
+    // --- Bước 7: Poll S2MM done (chờ TLAST từ core) ---
+    xil_printf("[6] Waiting S2MM (TLAST)...\r\n");
+    timeout = 0;
+    while (XAxiDma_Busy(&AxiDma, XAXIDMA_DEVICE_TO_DMA)) {
+        if (++timeout >= TIMEOUT_S2MM) {
+            xil_printf("ERROR: S2MM hung! TLAST không bao giờ đến.\r\n");
+            xil_printf("  expected_out_words=%d\r\n", expected_out_words);
+            return XST_FAILURE;
+        }
+    }
+    xil_printf("  S2MM OK (polls=%u)\r\n", timeout);
+
+    // Invalidate cache để đọc data mới từ DDR
+    Xil_DCacheInvalidateRange((UINTPTR)output_buf, (u32)expected_out_words * 8);
+    return XST_SUCCESS;
+}
+
+// =========================================================================
+// MAIN
+// =========================================================================
+int main() {
+    xil_printf("\r\n=== Dilithium Hardware Test ===\r\n");
+
+    if (init_peripherals() != XST_SUCCESS) {
+        xil_printf("System Halt.\r\n");
+        return -1;
+    }
+
+    u16 in_words  = 4;    // 256-bit seed = 4 x 64-bit
+    u16 out_words = 476;  // KeyGen Level 2
+
+    input_buf[0] = 0x0123456789ABCDEF;
+    input_buf[1] = 0x0123456789ABCDEF;
+    input_buf[2] = 0x0123456789ABCDEF;
+    input_buf[3] = 0x0123456789ABCDEF;
+
+    int ret = dilithium_run(0, 2, in_words, out_words);
+
+    if (ret != XST_SUCCESS) {
+        xil_printf("\r\n=== FAILED ===\r\n");
+        return -1;
+    }
+
+    xil_printf("\r\n=== OUTPUT ===\r\n");
+    for (int i = 0; i < 8; i++) {
+        xil_printf("out[%03d]: %08x%08x\r\n", i,
+                   (u32)(output_buf[i] >> 32),
+                   (u32)(output_buf[i] & 0xFFFFFFFF));
+    }
+    xil_printf("=== DONE ===\r\n");
+    return 0;
+}

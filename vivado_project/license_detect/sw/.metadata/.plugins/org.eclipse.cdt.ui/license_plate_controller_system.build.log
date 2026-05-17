@@ -1,0 +1,6 @@
+08:59:21 **** Build of configuration Debug for project license_plate_controller_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+08:59:21 Build Finished (took 92ms)
+

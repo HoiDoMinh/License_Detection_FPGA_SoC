@@ -1,0 +1,181 @@
+#include <stdio.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include "xparameters.h"
+#include "xaxidma.h"
+#include "xgpio.h"
+#include "xil_cache.h"
+
+#define DMA_DEV_ID       XPAR_AXIDMA_0_DEVICE_ID
+#define GPIO_DEV_ID      XPAR_GPIO_0_DEVICE_ID
+#define MAX_BUFFER_WORDS 2048
+
+
+#define SHARED_BRAM_BASE XPAR_BRAM_0_BASEADDR
+
+// Ép DMA và CPU đọc chung trên BRAM
+u64 *input_buf  = (u64 *)(SHARED_BRAM_BASE);
+u64 *output_buf = (u64 *)(SHARED_BRAM_BASE + 0x2000); // Cách ra 8KB
+
+
+//u64 input_buf[MAX_BUFFER_WORDS] __attribute__((aligned(64)));
+//u64 output_buf[MAX_BUFFER_WORDS] __attribute__((aligned(64)));
+
+XAxiDma AxiDma;
+XGpio   Gpio;
+
+int init_peripherals() {
+    int Status;
+    Status = XGpio_Initialize(&Gpio, GPIO_DEV_ID);
+    if (Status != XST_SUCCESS) { xil_printf("GPIO Init Failed\r\n"); return XST_FAILURE; }
+    XGpio_SetDataDirection(&Gpio, 1, 0x00000000);
+    XGpio_DiscreteWrite(&Gpio, 1, 0x00000000);
+
+    XAxiDma_Config *CfgPtr = XAxiDma_LookupConfig(DMA_DEV_ID);
+    if (!CfgPtr) { xil_printf("DMA config not found\r\n"); return XST_FAILURE; }
+    Status = XAxiDma_CfgInitialize(&AxiDma, CfgPtr);
+    if (Status != XST_SUCCESS) { xil_printf("DMA Init Failed\r\n"); return XST_FAILURE; }
+
+    XAxiDma_IntrDisable(&AxiDma, XAXIDMA_IRQ_ALL_MASK, XAXIDMA_DEVICE_TO_DMA);
+    XAxiDma_IntrDisable(&AxiDma, XAXIDMA_IRQ_ALL_MASK, XAXIDMA_DMA_TO_DEVICE);
+    xil_printf("Init OK\r\n");
+    return XST_SUCCESS;
+}
+
+void full_reset(u32 ctrl_val) {
+    XAxiDma_Reset(&AxiDma);
+    while (!XAxiDma_ResetIsDone(&AxiDma));
+    XGpio_DiscreteWrite(&Gpio, 1, 0x00000002); // soft_rst=1
+    for (volatile int i = 0; i < 10000; i++);
+    XGpio_DiscreteWrite(&Gpio, 1, ctrl_val);   // soft_rst=0, start=0
+    for (volatile int i = 0; i < 10000; i++);
+}
+
+// =========================================================================
+// DIAGNOSTIC: Đo chính xác bao nhiêu poll trước khi MM2S done
+// In ra trạng thái DMA register để biết DMA có thực sự nhận tready không
+// =========================================================================
+int dilithium_run_diagnostic(u8 mode, u8 sec_lvl, u16 input_words, u16 expected_out_words) {
+    int Status;
+
+    Xil_DCacheFlushRange((UINTPTR)input_buf, (u32)input_words * 8);
+    Xil_DCacheInvalidateRange((UINTPTR)output_buf, (u32)expected_out_words * 8);
+
+    u32 ctrl_val = 0;
+    ctrl_val |= ((u32)expected_out_words << 16);
+    ctrl_val |= ((u32)(sec_lvl & 0x7) << 4);
+    ctrl_val |= ((u32)(mode    & 0x3) << 2);
+
+    xil_printf("\r\n=== DIAGNOSTIC RUN ===\r\n");
+    xil_printf("ctrl_val=0x%08x\r\n", ctrl_val);
+
+    full_reset(ctrl_val);
+    xil_printf("[RESET done]\r\n");
+
+    // Setup S2MM
+    Status = XAxiDma_SimpleTransfer(&AxiDma, (UINTPTR)output_buf,
+                                    (u32)expected_out_words * 8,
+                                    XAXIDMA_DEVICE_TO_DMA);
+    xil_printf("[S2MM setup] status=%d\r\n", Status);
+    if (Status != XST_SUCCESS) return XST_FAILURE;
+
+    // Bật start=1
+    XGpio_DiscreteWrite(&Gpio, 1, ctrl_val | 0x1);
+    xil_printf("[START=1 written]\r\n");
+
+    // Đọc lại GPIO để xác nhận đã ghi đúng
+    // (kiểm tra bus không bị swap)
+    xil_printf("[GPIO readback] = 0x%08x (expect 0x%08x)\r\n",
+               XGpio_DiscreteRead(&Gpio, 1), ctrl_val | 0x1);
+
+    // Delay tăng dần — thử 5 mức delay khác nhau rồi setup MM2S
+    // Mục tiêu: tìm xem delay bao nhiêu thì MM2S không hung
+    for (volatile int i = 0; i < 50000; i++); // ~500µs tại 100MHz
+    xil_printf("[Waited 50000 cycles after start]\r\n");
+
+    // Setup MM2S
+    Status = XAxiDma_SimpleTransfer(&AxiDma, (UINTPTR)input_buf,
+                                    (u32)input_words * 8,
+                                    XAXIDMA_DMA_TO_DEVICE);
+    xil_printf("[MM2S setup] status=%d\r\n", Status);
+    if (Status != XST_SUCCESS) {
+        XGpio_DiscreteWrite(&Gpio, 1, ctrl_val);
+        return XST_FAILURE;
+    }
+
+    // Poll MM2S — in tiến trình mỗi 1 triệu poll
+    xil_printf("[Polling MM2S...]\r\n");
+    volatile u32 timeout = 0;
+    volatile u32 report  = 0;
+    while (XAxiDma_Busy(&AxiDma, XAXIDMA_DMA_TO_DEVICE)) {
+        timeout++;
+        report++;
+        if (report >= 5000000UL) {
+            report = 0;
+            // Đọc DMA status register trực tiếp để xem state
+            u32 mm2s_sr = XAxiDma_ReadReg(AxiDma.RegBase, 0x04); // MM2S Status
+            u32 s2mm_sr = XAxiDma_ReadReg(AxiDma.RegBase, 0x34); // S2MM Status
+            xil_printf("  [%u] MM2S_SR=0x%08x S2MM_SR=0x%08x\r\n",
+                       timeout, mm2s_sr, s2mm_sr);
+        }
+        if (timeout >= 50000000UL) {
+            u32 mm2s_sr = XAxiDma_ReadReg(AxiDma.RegBase, 0x04);
+            u32 s2mm_sr = XAxiDma_ReadReg(AxiDma.RegBase, 0x34);
+            xil_printf("TIMEOUT MM2S!\r\n");
+            xil_printf("  Final MM2S_SR=0x%08x\r\n", mm2s_sr);
+            xil_printf("  Final S2MM_SR=0x%08x\r\n", s2mm_sr);
+            xil_printf("  Bits MM2S_SR: Idle=%d Halted=%d\r\n",
+                       (mm2s_sr >> 1) & 1, mm2s_sr & 1);
+            xil_printf("  >> Nếu Idle=0 Halted=0: DMA đang chạy nhưng tready=0\r\n");
+            xil_printf("  >> Nếu Idle=1 Halted=0: DMA xong nhưng Busy() sai\r\n");
+            xil_printf("  >> Nếu Halted=1: DMA bị lỗi nội bộ\r\n");
+            XGpio_DiscreteWrite(&Gpio, 1, ctrl_val);
+            return XST_FAILURE;
+        }
+    }
+    xil_printf("MM2S OK! polls=%u\r\n", timeout);
+    XGpio_DiscreteWrite(&Gpio, 1, ctrl_val);
+
+    // Poll S2MM
+    xil_printf("[Polling S2MM...]\r\n");
+    timeout = 0;
+    while (XAxiDma_Busy(&AxiDma, XAXIDMA_DEVICE_TO_DMA)) {
+        if (++timeout >= 200000000UL) {
+            xil_printf("TIMEOUT S2MM! TLAST không đến.\r\n");
+            return XST_FAILURE;
+        }
+    }
+    xil_printf("S2MM OK! polls=%u\r\n", timeout);
+
+    Xil_DCacheInvalidateRange((UINTPTR)output_buf, (u32)expected_out_words * 8);
+    return XST_SUCCESS;
+}
+
+int main() {
+    xil_printf("\r\n=== Dilithium Diagnostic ===\r\n");
+
+    if (init_peripherals() != XST_SUCCESS) {
+        xil_printf("Halt.\r\n");
+        return -1;
+    }
+
+    input_buf[0] = 0x0123456789ABCDEF;
+    input_buf[1] = 0x0123456789ABCDEF;
+    input_buf[2] = 0x0123456789ABCDEF;
+    input_buf[3] = 0x0123456789ABCDEF;
+
+    int ret = dilithium_run_diagnostic(0, 2, 4, 476);
+
+    if (ret != XST_SUCCESS) {
+        xil_printf("\r\n=== FAILED ===\r\n");
+        return -1;
+    }
+
+    xil_printf("\r\n=== OUTPUT ===\r\n");
+    for (int i = 0; i < 4; i++) {
+        xil_printf("out[%d]: %08x%08x\r\n", i,
+                   (u32)(output_buf[i] >> 32),
+                   (u32)(output_buf[i] & 0xFFFFFFFF));
+    }
+    return 0;
+}

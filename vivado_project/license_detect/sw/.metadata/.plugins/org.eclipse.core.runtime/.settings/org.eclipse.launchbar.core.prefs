@@ -1,0 +1,9 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:Debugger_design_2_wrapper_sw-GDB,org.eclipse.launchbar.core.descriptorType.default\:Debugger_dilithium_sw-GDB,org.eclipse.launchbar.core.descriptorType.default\:Debugger_license_plate_controller-GDB,org.eclipse.launchbar.core.descriptorType.default\:Debugger_test2-Default,org.eclipse.launchbar.core.descriptorType.default\:Debugger_test2-GDB,org.eclipse.launchbar.core.descriptorType.default\:Debugger_test3-GDB,org.eclipse.launchbar.core.descriptorType.default\:Debugger_test5-GDB,org.eclipse.launchbar.core.descriptorType.default\:Debugger_test6-GDB
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_design_2_wrapper_sw-GDB/activeLaunchMode=embrun
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_design_2_wrapper_sw-GDB/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_license_plate_controller-GDB/activeLaunchMode=embrun
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_license_plate_controller-GDB/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local

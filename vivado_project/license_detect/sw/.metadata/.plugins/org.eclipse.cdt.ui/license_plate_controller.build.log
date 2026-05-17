@@ -1,0 +1,21 @@
+09:18:25 **** Incremental Build of configuration Debug for project license_plate_controller ****
+make all 
+'Building file: ../src/test_source.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/test_source.o" -ID:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/license_plate_pf/export/license_plate_pf/sw/license_plate_pf/standalone_domain/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/test_source.d" -MT"src/test_source.o" -o "src/test_source.o" "../src/test_source.c"
+'Finished building: ../src/test_source.c'
+' '
+'Building target: license_plate_controller.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/license_plate_pf/export/license_plate_pf/sw/license_plate_pf/standalone_domain/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "license_plate_controller.elf"  ./src/test_source.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: license_plate_controller.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size license_plate_controller.elf  |tee "license_plate_controller.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  13376	    272	   3104	  16752	   4170	license_plate_controller.elf
+'Finished building: license_plate_controller.elf.size'
+' '
+
+09:18:26 Build Finished (took 443ms)
+

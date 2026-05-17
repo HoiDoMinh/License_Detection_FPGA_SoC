@@ -1,0 +1,1131 @@
+TRACE::2026-04-20.10:27:37::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:37::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:37::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:37::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened new HwDB with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	""
+}
+TRACE::2026-04-20.10:27:38::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf"
+		}]
+}
+TRACE::2026-04-20.10:27:38::SCWPlatform::Boot application domains not present, creating them
+TRACE::2026-04-20.10:27:38::SCWPlatform::Pure FPGA device, no boot application will be created.
+TRACE::2026-04-20.10:27:38::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf"
+		}]
+}
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:38::SCWDomain::checking for install qemu data   : 
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:38::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:38::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:38::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+
+TRACE::2026-04-20.10:27:38::SCWMssOS::No sw design opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::mss does not exists at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::Creating sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::Adding the swdes entry, created swdb D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss with des name D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::updating the scw layer changes to swdes at   D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::Writing mss at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:38::SCWMssOS::Completed writing the mss file at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp
+TRACE::2026-04-20.10:27:38::SCWMssOS::Picking up changes from newly written mss file into SCW Layer. 
+TRACE::2026-04-20.10:27:38::SCWMssOS::Updated the changes from newly written mss file into SCW Layer. 
+TRACE::2026-04-20.10:27:38::SCWMssOS::Completed writing the mss file at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp
+TRACE::2026-04-20.10:27:38::SCWMssOS::Forcing BSP Sources regeneration.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Adding the swdes entry, mss present, able to open swdb D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss with des name system_2
+TRACE::2026-04-20.10:27:39::SCWMssOS::Writing the mss file completed D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone_domain",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"8.0",
+					"mssFile":	"",
+					"md5Digest":	"70885ef766b0806a750089b729c8e914",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+LOG::2026-04-20.10:27:39::SCWPlatform::Started generating the artifacts platform test3_pf
+TRACE::2026-04-20.10:27:39::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-04-20.10:27:39::SCWPlatform::Started generating the artifacts for system configuration test3_pf
+LOG::2026-04-20.10:27:39::SCWSystem::Checking the domain standalone_domain
+LOG::2026-04-20.10:27:39::SCWSystem::Not a boot domain 
+LOG::2026-04-20.10:27:39::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-04-20.10:27:39::SCWDomain::Generating domain artifcats
+TRACE::2026-04-20.10:27:39::SCWMssOS::Generating standalone artifcats
+TRACE::2026-04-20.10:27:39::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Completed writing the mss file at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp
+TRACE::2026-04-20.10:27:39::SCWMssOS::Mss edits present, copying mssfile into export location D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-04-20.10:27:39::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-04-20.10:27:39::SCWDomain::Skipping the build for domain :  standalone_domain
+TRACE::2026-04-20.10:27:39::SCWMssOS::skipping the bsp build ... 
+TRACE::2026-04-20.10:27:39::SCWMssOS::Copying to export directory.
+TRACE::2026-04-20.10:27:39::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-04-20.10:27:39::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-04-20.10:27:39::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-04-20.10:27:39::SCWSystem::Completed Processing the sysconfig test3_pf
+LOG::2026-04-20.10:27:39::SCWPlatform::Completed generating the artifacts for system configuration test3_pf
+TRACE::2026-04-20.10:27:39::SCWPlatform::Started preparing the platform 
+TRACE::2026-04-20.10:27:39::SCWSystem::Writing the bif file for system config test3_pf
+TRACE::2026-04-20.10:27:39::SCWSystem::dir created 
+TRACE::2026-04-20.10:27:39::SCWSystem::Writing the bif 
+TRACE::2026-04-20.10:27:39::SCWPlatform::Started writing the spfm file 
+TRACE::2026-04-20.10:27:39::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-04-20.10:27:39::SCWPlatform::Completed generating the platform
+TRACE::2026-04-20.10:27:39::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone_domain",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"8.0",
+					"mssFile":	"",
+					"md5Digest":	"70885ef766b0806a750089b729c8e914",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-04-20.10:27:39::SCWPlatform::updated the xpfm file.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone_domain",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"8.0",
+					"mssFile":	"",
+					"md5Digest":	"70885ef766b0806a750089b729c8e914",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"8.0",
+					"mssFile":	"",
+					"md5Digest":	"70885ef766b0806a750089b729c8e914",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-04-20.10:27:39::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_33
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"8.0",
+					"mssFile":	"",
+					"md5Digest":	"70885ef766b0806a750089b729c8e914",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-04-20.10:27:39::SCWPlatform::Clearing the existing platform
+TRACE::2026-04-20.10:27:39::SCWSystem::Clearing the existing sysconfig
+TRACE::2026-04-20.10:27:39::SCWMssOS::Removing the swdes entry for  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWSystem::Clearing the domains completed.
+TRACE::2026-04-20.10:27:39::SCWPlatform::Clearing the opened hw db.
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform location is D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Removing the HwDB with name D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened new HwDB with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWReader::Active system found as  test3_pf
+TRACE::2026-04-20.10:27:39::SCWReader::Handling sysconfig test3_pf
+TRACE::2026-04-20.10:27:39::SCWDomain::checking for install qemu data   : 
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::No sw design opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::mss exists loading the mss file  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Opened the sw design from mss  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Adding the swdes entry D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss with des name system_2
+TRACE::2026-04-20.10:27:39::SCWMssOS::updating the scw layer about changes
+TRACE::2026-04-20.10:27:39::SCWMssOS::Opened the sw design.  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-04-20.10:27:39::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:39::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2026-04-20.10:27:39::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:39::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:39::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:39::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:39::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:39::SCWReader::No isolation master present  
+LOG::2026-04-20.10:27:52::SCWPlatform::Started generating the artifacts platform test3_pf
+TRACE::2026-04-20.10:27:52::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-04-20.10:27:52::SCWPlatform::Started generating the artifacts for system configuration test3_pf
+LOG::2026-04-20.10:27:52::SCWSystem::Checking the domain standalone_domain
+LOG::2026-04-20.10:27:52::SCWSystem::Not a boot domain 
+LOG::2026-04-20.10:27:52::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-04-20.10:27:52::SCWDomain::Generating domain artifcats
+TRACE::2026-04-20.10:27:52::SCWMssOS::Generating standalone artifcats
+TRACE::2026-04-20.10:27:52::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-04-20.10:27:52::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:52::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:52::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:52::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:52::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:52::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:52::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:52::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:52::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:52::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:52::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:52::SCWMssOS::Completed writing the mss file at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp
+TRACE::2026-04-20.10:27:52::SCWMssOS::Mss edits present, copying mssfile into export location D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:52::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-04-20.10:27:52::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-04-20.10:27:52::SCWDomain::Building the domain as part of full build :  standalone_domain
+TRACE::2026-04-20.10:27:52::SCWMssOS::doing bsp build ... 
+TRACE::2026-04-20.10:27:52::SCWMssOS::System Command Ran  D: & cd  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp & make 
+TRACE::2026-04-20.10:27:52::SCWMssOS::make --no-print-directory seq_libs
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::'Finished building libraries sequentially.'
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::make -j 14 --no-print-directory par_libs
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::"Running Make include in microblaze_0/libsrc/axidma_v9_15/src"
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::make -C microblaze_0/libsrc/axidma_v9_15/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMP
+TRACE::2026-04-20.10:27:52::SCWMssOS::ILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wa
+TRACE::2026-04-20.10:27:52::SCWMssOS::ll -Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::"Running Make include in microblaze_0/libsrc/bram_v4_8/src"
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_8/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-04-20.10:27:52::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-04-20.10:27:52::SCWMssOS::-Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::"Running Make include in microblaze_0/libsrc/cpu_v2_16/src"
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_16/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-04-20.10:27:52::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-04-20.10:27:52::SCWMssOS::-Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:52::SCWMssOS::"Running Make include in microblaze_0/libsrc/gpio_v4_9/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/gpio_v4_9/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-04-20.10:27:53::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-04-20.10:27:53::SCWMssOS::-Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make include in microblaze_0/libsrc/standalone_v8_0/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/standalone_v8_0/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "C
+TRACE::2026-04-20.10:27:53::SCWMssOS::OMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections 
+TRACE::2026-04-20.10:27:53::SCWMssOS::-Wall -Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make include in microblaze_0/libsrc/uartlite_v3_7/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_7/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-04-20.10:27:53::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-04-20.10:27:53::SCWMssOS::all -Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make libs in microblaze_0/libsrc/axidma_v9_15/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/axidma_v9_15/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-04-20.10:27:53::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-04-20.10:27:53::SCWMssOS::-Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make libs in microblaze_0/libsrc/bram_v4_8/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_8/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-04-20.10:27:53::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-04-20.10:27:53::SCWMssOS::xtra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make libs in microblaze_0/libsrc/cpu_v2_16/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make libs in microblaze_0/libsrc/gpio_v4_9/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_16/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-04-20.10:27:53::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-04-20.10:27:53::SCWMssOS::xtra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make libs in microblaze_0/libsrc/standalone_v8_0/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/gpio_v4_9/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-04-20.10:27:53::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-04-20.10:27:53::SCWMssOS::xtra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/standalone_v8_0/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMP
+TRACE::2026-04-20.10:27:53::SCWMssOS::ILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wa
+TRACE::2026-04-20.10:27:53::SCWMssOS::ll -Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::"Running Make libs in microblaze_0/libsrc/uartlite_v3_7/src"
+
+TRACE::2026-04-20.10:27:53::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_7/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPIL
+TRACE::2026-04-20.10:27:53::SCWMssOS::ER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall
+TRACE::2026-04-20.10:27:53::SCWMssOS:: -Wextra -fno-tree-loop-distribute-patterns"
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::"DEBUG NON_LTO_OBJECTS is ../../../lib/microblaze_interrupt_handler.o"
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::'Finished building libraries parallelly.'
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::make --no-print-directory archive
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::mb-ar -r  microblaze_0/lib/libxil.a microblaze_0/lib/_exit.o microblaze_0/lib/errno.o microblaze_0/lib/fcntl.o microblaze_0/lib
+TRACE::2026-04-20.10:27:55::SCWMssOS::/hw_exception_handler.o microblaze_0/lib/inbyte.o microblaze_0/lib/microblaze_disable_dcache.o microblaze_0/lib/microblaze_disa
+TRACE::2026-04-20.10:27:55::SCWMssOS::ble_exceptions.o microblaze_0/lib/microblaze_disable_icache.o microblaze_0/lib/microblaze_disable_interrupts.o microblaze_0/lib
+TRACE::2026-04-20.10:27:55::SCWMssOS::/microblaze_enable_dcache.o microblaze_0/lib/microblaze_enable_exceptions.o microblaze_0/lib/microblaze_enable_icache.o microbl
+TRACE::2026-04-20.10:27:55::SCWMssOS::aze_0/lib/microblaze_enable_interrupts.o microblaze_0/lib/microblaze_exception_handler.o microblaze_0/lib/microblaze_flush_cach
+TRACE::2026-04-20.10:27:55::SCWMssOS::e_ext.o microblaze_0/lib/microblaze_flush_cache_ext_range.o microblaze_0/lib/microblaze_flush_dcache.o microblaze_0/lib/microbl
+TRACE::2026-04-20.10:27:55::SCWMssOS::aze_flush_dcache_range.o microblaze_0/lib/microblaze_init_dcache_range.o microblaze_0/lib/microblaze_init_icache_range.o microb
+TRACE::2026-04-20.10:27:55::SCWMssOS::laze_0/lib/microblaze_interrupt_handler.o microblaze_0/lib/microblaze_interrupts_g.o microblaze_0/lib/microblaze_invalidate_cac
+TRACE::2026-04-20.10:27:55::SCWMssOS::he_ext.o microblaze_0/lib/microblaze_invalidate_cache_ext_range.o microblaze_0/lib/microblaze_invalidate_dcache.o microblaze_0/
+TRACE::2026-04-20.10:27:55::SCWMssOS::lib/microblaze_invalidate_dcache_range.o microblaze_0/lib/microblaze_invalidate_icache.o microblaze_0/lib/microblaze_invalidate
+TRACE::2026-04-20.10:27:55::SCWMssOS::_icache_range.o microblaze_0/lib/microblaze_scrub.o microblaze_0/lib/microblaze_selftest.o microblaze_0/lib/microblaze_sleep.o 
+TRACE::2026-04-20.10:27:55::SCWMssOS::microblaze_0/lib/microblaze_update_dcache.o microblaze_0/lib/microblaze_update_icache.o microblaze_0/lib/outbyte.o microblaze_0
+TRACE::2026-04-20.10:27:55::SCWMssOS::/lib/print.o microblaze_0/lib/pvr.o microblaze_0/lib/xaxidma.o microblaze_0/lib/xaxidma_bd.o microblaze_0/lib/xaxidma_bdring.o 
+TRACE::2026-04-20.10:27:55::SCWMssOS::microblaze_0/lib/xaxidma_g.o microblaze_0/lib/xaxidma_selftest.o microblaze_0/lib/xaxidma_sinit.o microblaze_0/lib/xbram.o micr
+TRACE::2026-04-20.10:27:55::SCWMssOS::oblaze_0/lib/xbram_g.o microblaze_0/lib/xbram_intr.o microblaze_0/lib/xbram_selftest.o microblaze_0/lib/xbram_sinit.o microblaz
+TRACE::2026-04-20.10:27:55::SCWMssOS::e_0/lib/xgpio.o microblaze_0/lib/xgpio_extra.o microblaze_0/lib/xgpio_g.o microblaze_0/lib/xgpio_intr.o microblaze_0/lib/xgpio_
+TRACE::2026-04-20.10:27:55::SCWMssOS::selftest.o microblaze_0/lib/xgpio_sinit.o microblaze_0/lib/xil_assert.o microblaze_0/lib/xil_cache.o microblaze_0/lib/xil_clock
+TRACE::2026-04-20.10:27:55::SCWMssOS::ing.o microblaze_0/lib/xil_exception.o microblaze_0/lib/xil_mem.o microblaze_0/lib/xil_misc_psreset_api.o microblaze_0/lib/xil_
+TRACE::2026-04-20.10:27:55::SCWMssOS::printf.o microblaze_0/lib/xil_sleepcommon.o microblaze_0/lib/xil_testcache.o microblaze_0/lib/xil_testio.o microblaze_0/lib/xil
+TRACE::2026-04-20.10:27:55::SCWMssOS::_testmem.o microblaze_0/lib/xil_util.o microblaze_0/lib/xinterrupt_wrap.o microblaze_0/lib/xio.o microblaze_0/lib/xplatform_inf
+TRACE::2026-04-20.10:27:55::SCWMssOS::o.o microblaze_0/lib/xuartlite.o microblaze_0/lib/xuartlite_g.o microblaze_0/lib/xuartlite_intr.o microblaze_0/lib/xuartlite_l.
+TRACE::2026-04-20.10:27:55::SCWMssOS::o microblaze_0/lib/xuartlite_selftest.o microblaze_0/lib/xuartlite_sinit.o microblaze_0/lib/xuartlite_stats.o
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::'Finished building libraries'
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::Copying to export directory.
+TRACE::2026-04-20.10:27:55::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-04-20.10:27:55::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-04-20.10:27:55::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-04-20.10:27:55::SCWSystem::Completed Processing the sysconfig test3_pf
+LOG::2026-04-20.10:27:55::SCWPlatform::Completed generating the artifacts for system configuration test3_pf
+TRACE::2026-04-20.10:27:55::SCWPlatform::Started preparing the platform 
+TRACE::2026-04-20.10:27:55::SCWSystem::Writing the bif file for system config test3_pf
+TRACE::2026-04-20.10:27:55::SCWSystem::dir created 
+TRACE::2026-04-20.10:27:55::SCWSystem::Writing the bif 
+TRACE::2026-04-20.10:27:55::SCWPlatform::Started writing the spfm file 
+TRACE::2026-04-20.10:27:55::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-04-20.10:27:55::SCWPlatform::Completed generating the platform
+TRACE::2026-04-20.10:27:55::SCWMssOS::Saving the mss changes D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:55::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-04-20.10:27:55::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-04-20.10:27:55::SCWMssOS::Commit changes completed.
+TRACE::2026-04-20.10:27:55::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:55::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:55::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:55::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:55::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:55::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:55::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:55::SCWWriter::formatted JSON is {
+	"platformName":	"test3_pf",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"test3_pf",
+	"platHandOff":	"D:/DATA/DOAN/vivado_doan/dilithium3/dilithium_project/design_4_wrapper.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_4_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"test3_pf",
+	"systems":	[{
+			"systemName":	"test3_pf",
+			"systemDesc":	"test3_pf",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"test3_pf",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"8.0",
+					"mssFile":	"",
+					"md5Digest":	"70885ef766b0806a750089b729c8e914",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-04-20.10:27:55::SCWPlatform::updated the xpfm file.
+TRACE::2026-04-20.10:27:55::SCWPlatform::Trying to open the hw design at D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform::DSA given D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform::DSA absoulate path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform::DSA directory D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw
+TRACE::2026-04-20.10:27:55::SCWPlatform:: Platform Path D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/hw/design_4_wrapper.xsa
+TRACE::2026-04-20.10:27:55::SCWPlatform:: Unique name xilinx:vc707::0.0
+TRACE::2026-04-20.10:27:55::SCWPlatform::Trying to set the existing hwdb with name design_2_wrapper_34
+TRACE::2026-04-20.10:27:55::SCWPlatform::Opened existing hwdb design_2_wrapper_34
+TRACE::2026-04-20.10:27:55::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-04-20.10:27:55::SCWMssOS::Checking the sw design at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-04-20.10:27:55::SCWMssOS::DEBUG:  swdes dump  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/design_2_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/dilithium_pf/microblaze_0/standalone_domain/bsp/system.mss|system_1||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test2_pf/microblaze_0/standalone_domain/bsp/system.mss|system_0||
+D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss|system_2||
+
+TRACE::2026-04-20.10:27:55::SCWMssOS::Sw design exists and opened at  D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/sw/test3_pf/microblaze_0/standalone_domain/bsp/system.mss

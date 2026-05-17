@@ -1,0 +1,6 @@
+08:52:29 **** Build of configuration Debug for project dilithium_sw_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+08:52:29 Build Finished (took 95ms)
+

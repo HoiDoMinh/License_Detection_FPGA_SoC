@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;license_plate_controller/src/source.c&apos; to &apos;test_source.c&apos;" description="Rename resource &apos;source.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/source.c" name="test_source.c" stamp="1775749588169" updateReferences="true"/>
+</session>

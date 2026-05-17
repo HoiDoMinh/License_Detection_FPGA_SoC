@@ -1,0 +1,534 @@
+
+*** Running vivado
+    with args -log design_1_cnn_axi_core_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_cnn_axi_core_0_0.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source design_1_cnn_axi_core_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 382.125 ; gain = 62.242
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/ip_repo/cnn_axi_core_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_cnn_axi_core_0_0
+Command: synth_design -top design_1_cnn_axi_core_0_0 -part xc7a100tfgg484-2 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tfgg484-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 24572
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1224.348 ; gain = 412.816
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_cnn_axi_core_0_0' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ip/design_1_cnn_axi_core_0_0/synth/design_1_cnn_axi_core_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'cnn_axi_core_v1_0' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0.v:4]
+INFO: [Synth 8-6157] synthesizing module 'cnn_axi_core_v1_0_S00_AXI' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-226] default block is never used [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:735]
+INFO: [Synth 8-226] default block is never used [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:2895]
+INFO: [Synth 8-6157] synthesizing module 'cnn_top' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/cnn_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'conv_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:3]
+INFO: [Synth 8-3876] $readmem data file 'conv_weight.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:18]
+INFO: [Synth 8-3876] $readmem data file 'conv_bias.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:19]
+INFO: [Synth 8-155] case statement is not full and has no default [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'conv_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'maxpool_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'maxpool_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'fc_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:3]
+INFO: [Synth 8-3876] $readmem data file 'fc_weight.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:20]
+INFO: [Synth 8-3876] $readmem data file 'fc_bias.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'fc_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'argmax_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:3]
+INFO: [Synth 8-155] case statement is not full and has no default [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'argmax_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_top' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/cnn_top.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_axi_core_v1_0_S00_AXI' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_axi_core_v1_0' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_cnn_axi_core_0_0' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ip/design_1_cnn_axi_core_0_0/synth/design_1_cnn_axi_core_0_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element temp_sum_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:88]
+WARNING: [Synth 8-6014] Unused sequential element scaled_val_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:89]
+WARNING: [Synth 8-7137] Register img_addr_reg in module conv_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:60]
+WARNING: [Synth 8-7137] Register conv_data_reg in module conv_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:91]
+WARNING: [Synth 8-7137] Register conv_addr_reg in module conv_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:95]
+WARNING: [Synth 8-7137] Register relu_addr_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:36]
+WARNING: [Synth 8-7137] Register max_val_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:48]
+WARNING: [Synth 8-7137] Register pool_data_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:68]
+WARNING: [Synth 8-7137] Register pool_addr_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:69]
+WARNING: [Synth 8-7137] Register acc_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:51]
+WARNING: [Synth 8-7137] Register pool_addr_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:60]
+WARNING: [Synth 8-7137] Register fc_data_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:92]
+WARNING: [Synth 8-7137] Register fc_addr_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:93]
+WARNING: [Synth 8-7137] Register fc_addr_reg in module argmax_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:28]
+WARNING: [Synth 8-7137] Register max_score_reg in module argmax_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:39]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:476]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg2_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:477]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1941.602 ; gain = 1130.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1941.602 ; gain = 1130.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1941.602 ; gain = 1130.070
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1941.602 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+
+*** Running vivado
+    with args -log design_1_cnn_axi_core_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_cnn_axi_core_0_0.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source design_1_cnn_axi_core_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 381.180 ; gain = 62.359
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/ip_repo/cnn_axi_core_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_cnn_axi_core_0_0
+Command: synth_design -top design_1_cnn_axi_core_0_0 -part xc7a100tfgg484-2 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tfgg484-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 23284
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1223.023 ; gain = 414.410
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_cnn_axi_core_0_0' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ip/design_1_cnn_axi_core_0_0/synth/design_1_cnn_axi_core_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'cnn_axi_core_v1_0' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0.v:4]
+INFO: [Synth 8-6157] synthesizing module 'cnn_axi_core_v1_0_S00_AXI' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-226] default block is never used [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:735]
+INFO: [Synth 8-226] default block is never used [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:2895]
+INFO: [Synth 8-6157] synthesizing module 'cnn_top' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/cnn_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'conv_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:3]
+INFO: [Synth 8-3876] $readmem data file 'conv_weight.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:18]
+INFO: [Synth 8-3876] $readmem data file 'conv_bias.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:19]
+INFO: [Synth 8-155] case statement is not full and has no default [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'conv_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'maxpool_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'maxpool_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'fc_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:3]
+INFO: [Synth 8-3876] $readmem data file 'fc_weight.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:20]
+INFO: [Synth 8-3876] $readmem data file 'fc_bias.mem' is read successfully [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'fc_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'argmax_layer' [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:3]
+INFO: [Synth 8-155] case statement is not full and has no default [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'argmax_layer' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_top' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/cnn_top.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_axi_core_v1_0_S00_AXI' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cnn_axi_core_v1_0' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_cnn_axi_core_0_0' (0#1) [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ip/design_1_cnn_axi_core_0_0/synth/design_1_cnn_axi_core_0_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element temp_sum_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:88]
+WARNING: [Synth 8-6014] Unused sequential element scaled_val_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:89]
+WARNING: [Synth 8-7137] Register img_addr_reg in module conv_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:60]
+WARNING: [Synth 8-7137] Register conv_data_reg in module conv_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:91]
+WARNING: [Synth 8-7137] Register conv_addr_reg in module conv_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/conv_layer.v:95]
+WARNING: [Synth 8-7137] Register relu_addr_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:36]
+WARNING: [Synth 8-7137] Register max_val_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:48]
+WARNING: [Synth 8-7137] Register pool_data_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:68]
+WARNING: [Synth 8-7137] Register pool_addr_reg in module maxpool_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/maxpool_layer.v:69]
+WARNING: [Synth 8-7137] Register acc_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:51]
+WARNING: [Synth 8-7137] Register pool_addr_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:60]
+WARNING: [Synth 8-7137] Register fc_data_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:92]
+WARNING: [Synth 8-7137] Register fc_addr_reg in module fc_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/fc_layer.v:93]
+WARNING: [Synth 8-7137] Register fc_addr_reg in module argmax_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:28]
+WARNING: [Synth 8-7137] Register max_score_reg in module argmax_layer has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/src/argmax_layer.v:39]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:476]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg2_reg was removed.  [d:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.gen/sources_1/bd/design_1/ipshared/3228/hdl/cnn_axi_core_v1_0_S00_AXI.v:477]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module cnn_axi_core_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1938.434 ; gain = 1129.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1938.434 ; gain = 1129.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1938.434 ; gain = 1129.820
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 1938.434 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2112.949 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.201 . Memory (MB): peak = 2112.949 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fc_layer'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'argmax_layer'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'cnn_top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE3 |                              000 |                              000
+                 iSTATE1 |                              001 |                              001
+                  iSTATE |                              010 |                              010
+                 iSTATE0 |                              011 |                              011
+                 iSTATE2 |                              100 |                              100
+                 iSTATE4 |                              101 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'argmax_layer'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                RUN_CONV |                              001 |                              001
+                RUN_POOL |                              010 |                              010
+                  RUN_FC |                              011 |                              011
+                RUN_AMAX |                              100 |                              100
+                    DONE |                              101 |                              101
+                  iSTATE |                              110 |                              111
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'cnn_top'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input   13 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 262   
+	               16 Bit    Registers := 4     
+	               13 Bit    Registers := 2     
+	               12 Bit    Registers := 2     
+	               11 Bit    Registers := 2     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 8     
+	                6 Bit    Registers := 5     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 3     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 18    
++---RAMs : 
+	              42K Bit	(5408 X 8 bit)          RAMs := 1     
+	              10K Bit	(1352 X 8 bit)          RAMs := 1     
+	               6K Bit	(784 X 8 bit)          RAMs := 1     
+	               1K Bit	(36 X 32 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 255   
+	   8 Input   32 Bit        Muxes := 4     
+	   9 Input   16 Bit        Muxes := 1     
+	   8 Input   16 Bit        Muxes := 1     
+	  10 Input   13 Bit        Muxes := 1     
+	   4 Input   13 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	  10 Input    7 Bit        Muxes := 1     
+	   8 Input    6 Bit        Muxes := 1     
+	   6 Input    6 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   8 Input    5 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 2     
+	  10 Input    4 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 3     
+	   3 Input    4 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 6     
+	   4 Input    3 Bit        Muxes := 1     
+	  10 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 2     
+	   8 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 2     
+	  10 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 14    
+	   8 Input    1 Bit        Muxes := 25    
+	   4 Input    1 Bit        Muxes := 1     
+	  10 Input    1 Bit        Muxes := 11    
+	   6 Input    1 Bit        Muxes := 6     
+	   7 Input    1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port s00_axi_awprot[2] in module design_1_cnn_axi_core_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[1] in module design_1_cnn_axi_core_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[0] in module design_1_cnn_axi_core_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[2] in module design_1_cnn_axi_core_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[1] in module design_1_cnn_axi_core_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[0] in module design_1_cnn_axi_core_0_0 is either unconnected or has no load
+INFO: [Synth 8-4652] Swapped enable and write-enable on 1 RAM instances of RAM cnn_inst/img_ram_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM cnn_inst/conv_ram_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 1 RAM instances of RAM cnn_inst/pool_ram_reg to conserve power
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/w_data_reg_reg[6]' (FD) to 'cnn_inst/u_conv/w_data_reg_reg[7]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[6]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[7]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[7]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[8]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[8]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[9]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[9]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[10]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[10]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[11]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[12]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[12]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[13]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[13]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[14]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_conv/b_data_reg_reg[14]' (FD) to 'cnn_inst/u_conv/b_data_reg_reg[15]'
+INFO: [Synth 8-3886] merging instance 'cnn_inst/u_fc/w_data_reg_reg[5]' (FD) to 'cnn_inst/u_fc/w_data_reg_reg[6]'
+INFO: [Synth 8-3886] merging instance 'axi_rresp_reg[0]' (FDRE) to 'axi_rresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\axi_rresp_reg[1] )
+INFO: [Synth 8-3886] merging instance 'axi_bresp_reg[0]' (FDRE) to 'axi_bresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\axi_bresp_reg[1] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:06:01 ; elapsed = 00:06:41 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|conv_layer  | w_mem      | 128x8         | LUT            | 
+|fc_layer    | w_mem      | 65536x8       | LUT            | 
++------------+------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                    | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/img_ram_reg  | 0 K x 8(READ_FIRST)    | W |   | 0 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/conv_ram_reg | 5 K x 8(READ_FIRST)    | W |   | 5 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/pool_ram_reg | 1 K x 8(READ_FIRST)    | W |   | 1 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/fc_ram_reg   | 36 x 32(READ_FIRST)    | W |   | 36 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
++-------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:06:08 ; elapsed = 00:06:47 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:06:08 ; elapsed = 00:06:48 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                    | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/img_ram_reg  | 0 K x 8(READ_FIRST)    | W |   | 0 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/conv_ram_reg | 5 K x 8(READ_FIRST)    | W |   | 5 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 2      | 
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/pool_ram_reg | 1 K x 8(READ_FIRST)    | W |   | 1 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|cnn_axi_core_v1_0_S00_AXI__GB5 | cnn_inst/fc_ram_reg   | 36 x 32(READ_FIRST)    | W |   | 36 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
++-------------------------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/u_fc/w_data_reg_reg[7]' (FD) to 'cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/u_fc/w_data_reg_reg[6]'
+INFO: [Synth 8-7052] The timing for the instance cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/u_fc/b_data_reg_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/img_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/conv_ram_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/conv_ram_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/pool_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cnn_axi_core_v1_0_S00_AXI_insti_5/inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/fc_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:06:11 ; elapsed = 00:06:58 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/u_fc/b_data_reg_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/img_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/conv_ram_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/conv_ram_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/pool_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/cnn_axi_core_v1_0_S00_AXI_inst/cnn_inst/fc_ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:06:17 ; elapsed = 00:07:04 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:06:17 ; elapsed = 00:07:04 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:06:18 ; elapsed = 00:07:05 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:06:18 ; elapsed = 00:07:05 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:06:18 ; elapsed = 00:07:06 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:06:18 ; elapsed = 00:07:06 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   125|
+|2     |LUT1     |    13|
+|3     |LUT2     |   438|
+|4     |LUT3     |   169|
+|5     |LUT4     |   378|
+|6     |LUT5     |  3545|
+|7     |LUT6     |  6482|
+|8     |MUXF7    |  3031|
+|9     |MUXF8    |   742|
+|10    |RAMB18E1 |     4|
+|14    |RAMB36E1 |     2|
+|15    |FDCE     |   266|
+|16    |FDRE     |  8489|
+|17    |FDSE     |     8|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:06:18 ; elapsed = 00:07:06 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:05:44 ; elapsed = 00:06:48 . Memory (MB): peak = 2112.949 ; gain = 1129.820
+Synthesis Optimization Complete : Time (s): cpu = 00:06:18 ; elapsed = 00:07:07 . Memory (MB): peak = 2112.949 ; gain = 1304.336
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.198 . Memory (MB): peak = 2112.949 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3904 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2112.949 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: b5ea969c
+INFO: [Common 17-83] Releasing license: Synthesis
+81 Infos, 30 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:06:26 ; elapsed = 00:07:15 . Memory (MB): peak = 2112.949 ; gain = 1699.832
+INFO: [Common 17-1381] The checkpoint 'D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.runs/design_1_cnn_axi_core_0_0_synth_1/design_1_cnn_axi_core_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_cnn_axi_core_0_0, cache-ID = 00a9c208ea2d1650
+INFO: [Coretcl 2-1174] Renamed 7 cell refs.
+INFO: [Common 17-1381] The checkpoint 'D:/Tailieucackyhoc/HK2NAM3/CSE/DOAN/clone_githup/vivado_project/license_detect/license_detect.runs/design_1_cnn_axi_core_0_0_synth_1/design_1_cnn_axi_core_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_cnn_axi_core_0_0_utilization_synth.rpt -pb design_1_cnn_axi_core_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Apr  9 22:32:59 2026...
